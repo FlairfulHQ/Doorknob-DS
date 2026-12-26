@@ -1,0 +1,19 @@
+# Third-party components
+
+| Component | License | Use |
+|---|---|---|
+| gbarecomp (mstan) | PolyForm Noncommercial 1.0.0 | GBA recompiler + hardware runtime |
+| recomp-ui (mstan) | see recomp-ui-LICENSE.txt | Launcher and in-game menu |
+| arm-recomp-core (mstan) | MIT | ARM code generation in the recompiler |
+| Jrickey/gba-recomp, ported parts in gbarecomp | MIT or Apache-2.0 | Sound mixer and detection, screen colors, clock |
+| mGBA, `bios_hle.cpp` and `bios_hle.h` in gbarecomp | MPL-2.0 | BIOS functions. We use these files unchanged; their source is at <https://github.com/mstan/gbarecomp>, revision in `dependencies.lock.json` |
+| SDL 2.30.9 (mstan's fork) | zlib | Window, audio, input (statically linked). Changed for Android sound and display, see `patches/sdl-android-audio.patch` |
+| hidapi, inside SDL | used under its BSD-style license | Controllers |
+| rcheevos | MIT | RetroAchievements |
+| TinyCC 0.9.27, desktop only | LGPL 2.1 | Unmodified tcc.exe/libtcc.dll used as an external compiler for self-healing |
+| MinGW-w64 GCC runtime | GPL with GCC Runtime Library Exception / ZPL | libstdc++, libgcc, winpthread DLLs |
+| Dear ImGui (via recomp-ui) | MIT | UI |
+| ProggyClean font, inside Dear ImGui: Copyright (c) 2004, 2005 Tristan Grimmer | MIT | Dear ImGui's built-in fallback font |
+| stb_image, stb_image_write, stb_truetype (via recomp-ui) | MIT or public domain | Pictures and fonts |
+| tiny file dialogs (via recomp-ui) | zlib | File choice on desktop |
+| toml++ 3.4.0 | MIT | Config files, in the recompiler only |

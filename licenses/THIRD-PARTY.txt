@@ -1,0 +1,38 @@
+What is in this kit, and under which licence. The texts are in this folder.
+
+In the app and the ready-made parts of its game library (parts\):
+  Doorknob DS and Mother3Recomp   PolyForm Noncommercial 1.0.0   doorknob-ds-LICENSE.txt, CREDITS.txt
+  gbarecomp                       PolyForm Noncommercial 1.0.0   gbarecomp-LICENSE.txt
+    bios_hle.cpp and bios_hle.h, ported from mGBA: MPL-2.0       mgba-bios_hle-MPL-2.0.txt
+      We use both files unchanged. Their source is at https://github.com/mstan/gbarecomp,
+      revision e353848ca8e82e7860469a235784a000102e7781.
+    parts ported from JRickey's gba-recomp: MIT                 jrickey-gba-recomp-LICENSE.txt
+  arm-recomp-core                 MIT                            arm-recomp-core-LICENSE.txt
+  SDL 2, changed for this app     zlib                           SDL2-LICENSE.txt, SDL2-yuv2rgb-LICENSE.txt
+    hidapi, inside SDL            BSD                            hidapi-LICENSE-bsd.txt
+  recomp-ui                       MIT                            recomp-ui-LICENSE.txt
+    Dear ImGui                    MIT                            imgui-LICENSE.txt
+      ProggyClean font, inside Dear ImGui: Copyright (c) 2004, 2005 Tristan Grimmer, MIT
+                                                                 proggyclean-LICENSE.txt
+    stb                           MIT or public domain           stb-LICENSE.txt
+    tiny file dialogs             zlib                           tinyfiledialogs-LICENSE.txt
+  rcheevos                        MIT                            rcheevos-LICENSE.txt
+
+Programs for the PC:
+  parts\tools\gba_recompile.exe   gbarecomp's generator, with toml++ (MIT, tomlplusplus-LICENSE.txt)
+  parts\tools\game_icon.exe       Doorknob DS, makes the icon from your ROM
+    Both include the GCC runtime (GPL 3 with the GCC Runtime Library Exception:
+    gcc-runtime.txt, gcc-GPL-3.0.txt) and the MinGW-w64 runtime with winpthreads
+    (mingw-w64-runtime.txt).
+  python\                         Python 3.12.10, the official package, only the parts used here.
+                                  PSF licence; it also covers Microsoft's runtime library
+                                  (python-LICENSE.txt)
+    OpenSSL 3.0.16                Apache 2.0                     openssl-Apache-2.0.txt
+    libffi                        MIT                            libffi-LICENSE.txt
+    zlib                          zlib                           zlib-LICENSE.txt
+
+THIRD-PARTY-sources.txt is the list for the whole project; not everything on it is in this kit.
+
+Not in this kit: the builder downloads Clang, LLD and the C and C++ library files from Google's
+Android NDK r27b, after you accept Google's licence, and removes them when the app is finished.
+The finished app contains Google's copy of LLVM's C++ library (Apache 2.0 with LLVM exception).
