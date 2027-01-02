@@ -44,4 +44,6 @@ Made by FlairfulHQ with Claude. Built on Mother3Recomp (Project Doorknob) and it
 
 Doorknob DS is free and noncommercial, under the [PolyForm Noncommercial License 1.0.0](LICENSE). Other parts have their own licenses, in the [licenses](licenses) folder.
 
+For programmers: the code of the second screen is in [second-screen](second-screen), for use in other noncommercial projects. [Its license](second-screen/LICENSE) covers that folder only.
+
 Not affiliated with or endorsed by Nintendo or anyone else who made MOTHER 3.

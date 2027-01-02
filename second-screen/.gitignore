@@ -1,0 +1,7 @@
+build/
+*.gba
+*.GBA
+*.sav
+*.bin
+*.apk
+*.zip
