@@ -40,7 +40,7 @@ Issues are public, so look through the text for anything private before you post
 
 ## Credits and licenses
 
-Made by FlairfulHQ with Claude. Built on Mother3Recomp (Project Doorknob) and its Android port by YlPorts. See the [full credits](licenses/CREDITS.txt) and [what is in the kit, and under which license](licenses/THIRD-PARTY.txt).
+Made by FlairfulHQ with Claude. Doorknob DS is a fork of [Mother3Recomp](https://github.com/josiahg2502-glitch/Mother3Recomp) by Josiah and contributors, with its Android port by YlPorts. It runs on [gbarecomp](https://github.com/mstan/gbarecomp) by Matthew Stanley. See the [full credits](licenses/CREDITS.txt) and [what is in the kit, and under which license](licenses/THIRD-PARTY.txt).
 
 Doorknob DS is free and noncommercial, under the [PolyForm Noncommercial License 1.0.0](LICENSE). Other parts have their own licenses, in the [licenses](licenses) folder.
 
